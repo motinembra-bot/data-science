@@ -1,0 +1,11 @@
+print("1. Stay curious!")
+print("2. Small steps bring progress.")
+print("3. Patience moves us forward.")
+print("4.", "Challenges help us grow.")
+print("5. A kind act brightens a day.")
+print("6. Listen to discover new ideas.")
+print("7. Plans turn dreams into action!", end="\n")
+print("8. Keep an open mind.")
+print("9.", "Creativity needs imagination.")
+print("10. New beginnings shape the future.")
+
